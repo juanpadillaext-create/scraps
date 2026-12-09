@@ -1,0 +1,48 @@
+# Python bytecode / virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Scraped HTML pages & directories
+paginas/
+**/paginas/
+*.html
+
+# Scraped raw data, exports and databases
+*.xlsx
+*.xls
+*.csv
+*.sqlite
+*.sqlite3
+*.db
+datos/
+**/datos/
+salida_superzoo/
+
+# Temp files and debug dumps
+temp_*.json
+temp_*.txt
+temp_*.py
+temp_resp.json
+datos_historico_semanal.json
+*.tmp
+*.log
+
+# Sensitive credentials & environment files
+.env*
+*.key
+*.pem
+*.secret
+*.p12
+credentials*.json
+service_account*.json
+.clasprc.json
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
